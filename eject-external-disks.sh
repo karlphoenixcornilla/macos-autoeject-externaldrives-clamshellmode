@@ -25,12 +25,12 @@ eject_external_disks() {
 
     # Try catch in the case the diskutil eject fails, I don't know the scenarios yet,
     # but it's best to know for debugging purposes
-    if diskutil eject $external_disks 2>/dev/null; then
+    if diskutil eject $external_disks 2>&1 >/dev/null; then
 
         echo "Success: ejected " $external_disks " succesfully"
     else 
 
-        local error_msg=$(diskutil eject $external_disks 2>&1 >dev/null)
+        local error_msg=$(diskutil eject $external_disks 2>&1 >/dev/null)
         echo "Error: $error_msg"
         exit 1
     fi 
