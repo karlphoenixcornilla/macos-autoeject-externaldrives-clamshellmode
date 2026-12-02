@@ -5,6 +5,7 @@ Ejects your external drives when you close your macbook's lid or when your macbo
 
 # Todo List
 - [x] Implement the eject-external-disks.sh
-- [ ] Implement the remount-external-disks.sh
-    - [ ] Use mount | grep -E '^/dev/disk4.*' to disk ejected state.
+    - [ ] Make the message per disk rather than showing all at once to catch possible eject errors
+- [x] Implement the remount-external-disks.sh
+    - [x] Use mount | grep -E '^/dev/disk4.*' to disk ejected state.
 - [ ] Create the background service
