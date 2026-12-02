@@ -44,6 +44,6 @@ remount_external_disks() {
     return 1
 }
 
-result="$(remount_external_disks)"
+RESULT="$(remount_external_disks)"
 
-echo "$result"
+echo "$RESULT"
